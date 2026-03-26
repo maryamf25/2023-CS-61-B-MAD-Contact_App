@@ -102,7 +102,6 @@ class MainActivity : AppCompatActivity(), ContactAdapter.OnContactActionListener
             )
             insets
         }
-
         // Setup RecyclerView
         contactAdapter = ContactAdapter(displayedContacts, this)
         recyclerViewContacts.layoutManager = LinearLayoutManager(this)
